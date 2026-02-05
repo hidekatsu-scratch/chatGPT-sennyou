@@ -1,0 +1,2 @@
+# chatGPT-sennyou
+ahaha
